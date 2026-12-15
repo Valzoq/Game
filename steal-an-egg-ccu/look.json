@@ -1,0 +1,15 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "live players in Steal an Egg now, up or down since last check, today's peak, a line of the day",
+  "asked": "make it look 100x cooler",
+  "theme": true,
+  "build": "coins",
+  "things": ["golden egg", "incubator", "nest", "heist alarm light", "cracked shell", "coin stack"],
+  "ideas": [
+    {"name": "Golden egg gauge", "body": "a big flat gold egg on deep night navy, filled from the bottom like a yolk rising", "holds": "egg fill shows players now vs today's peak, number beside it in white, line chart under", "detail": "no pets, no characters, no game art", "own": false, "ground": "#0F1530 #FFC83D #FFE7A3 #FF4D5E, dark twin #0B1024", "type": "rounded", "rows": "label left gray, value right white", "fit": 5},
+    {"name": "Heist alarm", "body": "near-black ground, a red LIVE light, red laser line chart across the full width", "holds": "huge number top left, red line of the day runs edge to edge under it", "detail": "no vault or lock art", "own": false, "ground": "#0B0B10 #FF3B4E #FFFFFF #8A8F9C, dark twin #0B0B10", "type": "rounded", "rows": "small caps label over value", "fit": 4},
+    {"name": "Incubator meter", "body": "warm egg-white ground, mint glass tube on the right side filling with players", "holds": "tube height is players vs peak, number large at left, peak at tube top", "detail": "no glow or glass shine", "own": false, "ground": "#FFF6E6 #1F8A70 #FFB703 #2B2D42, dark twin #14201C", "type": "rounded", "rows": "dot, label, value", "fit": 3},
+    {"name": "Plain card", "body": "white card, ink and gray text, one gold accent on the chart line", "holds": "number top, chart middle, peak and change below", "detail": "no egg shape", "own": false, "ground": "#FFFFFF #111111 #8E8E93 #E0A800, dark twin #1C1C1E", "type": "default", "rows": "label left, value right", "fit": 4, "calm": true}
+  ]
+}
