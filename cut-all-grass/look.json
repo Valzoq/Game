@@ -1,0 +1,16 @@
+{
+  "level": 2,
+  "use": "personal",
+  "core": "live players in Cut ALL Grass now, change since last check, a detailed line of the day with times and player numbers, today's peak and low, 24 h average, visits, favorites, likes",
+  "asked": "same theme as their other game widgets: sleek black liquid glass analytics dashboard with blue gradient lines, more points and more details on the graph (times along the bottom, numbers on the side)",
+  "theme": false,
+  "ownLook": true,
+  "build": "coins",
+  "things": ["stat tile", "line chart", "time axis", "value axis", "trend arrow", "daily bars"],
+  "ideas": [
+    {"name": "Analytics tiles", "body": "black ground fading to deep navy, near-black glass panes, 1 blue gradient line with hourly dots, gridlines, times and numbers", "holds": "big count top, line of 24 hours in a glass pane, stats grid pane below", "detail": "no game colors", "own": false, "ground": "#000000 #FFFFFF #7AA2FF #3D67FF, dark twin #000000", "type": "default", "rows": "label 13 gray over value 15 bold", "fit": 5},
+    {"name": "Blue line card", "body": "black card, big white number, 1 wide blue line across the bottom", "holds": "number top left, line edge to edge below", "detail": "no panes", "own": false, "ground": "#000000 #FFFFFF #8E8E93 #7AA2FF, dark twin #000000", "type": "default", "rows": "label left, value right", "fit": 3, "calm": true},
+    {"name": "Graphite panel", "body": "graphite ground, white text, blue line", "holds": "number top, line under it", "detail": "no gradient", "own": false, "ground": "#1C1D21 #FFFFFF #9CA3AF #4C82FF, dark twin #1C1D21", "type": "default", "rows": "label left, value right", "fit": 2},
+    {"name": "Blue band", "body": "black ground with 1 blue band holding the count", "holds": "the band holds players now", "detail": "no chart", "own": false, "ground": "#000000 #2F6BFF #FFFFFF #111317, dark twin #000000", "type": "default", "rows": "label left, value right", "fit": 1}
+  ]
+}
