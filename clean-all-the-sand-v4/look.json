@@ -1,0 +1,16 @@
+{
+  "level": 2,
+  "use": "personal",
+  "core": "live players in Clean All The Sand now, change since last check, today's peak, the line of the day, total visits, favorites",
+  "asked": "sleek liquid glass, neutral, like the Roblox creator analytics dashboard with blue lines; not the game's style",
+  "theme": false,
+  "ownLook": true,
+  "build": "coins",
+  "things": ["stat tile", "line chart", "time axis", "trend arrow", "daily bars", "refresh"],
+  "ideas": [
+    {"name": "Analytics tiles", "body": "neutral pale gray ground (graphite at night), white stat tiles, 1 blue line chart with a soft blue fill", "holds": "tiles hold players now and today's peak, blue line holds the last 24 hours, lower tiles visits and favorites", "detail": "no game colors, no shapes beyond tiles and line", "own": false, "ground": "#F2F3F5 #FFFFFF #111317 #2F6BFF, dark twin #16171A", "type": "default", "rows": "label 13 gray over value bold", "fit": 5},
+    {"name": "Blue line card", "body": "white card, big black number, 1 wide blue line across the bottom", "holds": "number top left, line edge to edge below", "detail": "no tiles", "own": false, "ground": "#FFFFFF #111317 #6B7280 #2F6BFF, dark twin #1C1C1E", "type": "default", "rows": "label left, value right", "fit": 4, "calm": true},
+    {"name": "Graphite panel", "body": "graphite ground, white text, blue line and blue dot for now", "holds": "number top, line under it, rows below", "detail": "no light mode tint", "own": false, "ground": "#1C1D21 #FFFFFF #9CA3AF #4C82FF, dark twin #1C1D21", "type": "default", "rows": "label left, value right", "fit": 3},
+    {"name": "Blue band", "body": "pale ground with 1 blue band holding the count", "holds": "the band holds players now", "detail": "no chart", "own": false, "ground": "#F2F3F5 #2F6BFF #FFFFFF #111317, dark twin #16171A", "type": "default", "rows": "label left, value right", "fit": 2}
+  ]
+}
