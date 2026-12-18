@@ -1,0 +1,15 @@
+{
+  "level": 5,
+  "use": "personal",
+  "core": "live players in Clean All The Sand now, up or down since last check, today's peak, the line of the day",
+  "asked": "make it 10x better looking (before: 100x cooler)",
+  "theme": true,
+  "build": "coins",
+  "things": ["sand dune", "hourglass", "sand grains", "broom", "bucket and shovel", "desert sun"],
+  "ideas": [
+    {"name": "Sunset dune", "body": "the last 24 hours as one huge sand-gold dune rising from the bottom edge, deep dusk-violet sky above", "holds": "dune height is players through the day, its crest marks now; big white number on the sky", "detail": "no sun art, no grains, no figures", "own": true, "ground": "#2B1B5A #F2C46D #FF8A5B #FFFFFF, dark twin #1E1342", "type": "rounded", "rows": "small label over bold value, on the sky", "fit": 5},
+    {"name": "Hourglass", "body": "a tall flat hourglass in sand gold on deep teal, sand piled in the lower bulb", "holds": "lower bulb fills with players now vs today's peak, number to its right", "detail": "no frame wood, no shine", "own": true, "ground": "#0E3B43 #F2C46D #FFE3A3 #FFFFFF, dark twin #0A2B31", "type": "rounded", "rows": "label left, value right", "fit": 4},
+    {"name": "Grain grid", "body": "bright sand ground, a row of round grains, 1 per hour today, darker for busy hours", "holds": "each grain is an hour, its depth the players then; hero in deep brown", "detail": "no dune, no line chart", "own": true, "ground": "#F6D58E #3A2405 #C9822E #FFF4DC, dark twin #2B1D0C", "type": "rounded", "rows": "grain chip then value", "fit": 4},
+    {"name": "Plain card", "body": "white card, ink and gray text, 1 sand accent on the chart line", "holds": "number top, chart middle, peak and change below", "detail": "no sand shape", "own": false, "ground": "#FFFFFF #111111 #8E8E93 #C98A2E, dark twin #1C1C1E", "type": "default", "rows": "label left, value right", "fit": 4, "calm": true}
+  ]
+}
