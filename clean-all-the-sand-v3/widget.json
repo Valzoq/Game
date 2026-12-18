@@ -1,0 +1,29 @@
+{
+ "skill": "ac03dee0.dd76149f",
+ "harness": "1.1",
+ "name": "Clean All The Sand Live",
+ "prompt": "Make a Home Screen widget that shows the live CCU of my sand game, Clean All The Sand (Roblox place 117128316327496). Make the design simpler and just better.",
+ "look": {
+  "level": 3,
+  "style": "Sand card",
+  "idea": "How many play Clean All The Sand right now",
+  "hero": "The live player count, big in deep brown on a soft sand card, with 1 line of the day",
+  "archetype": "chart",
+  "palette": "soft sand ground, deep brown ink, a darker sand line, green for up, red for down; deep brown ground with sand ink at night",
+  "type": "default"
+ },
+ "hosts": [
+  "apis.roblox.com",
+  "games.roblox.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 15
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "live players in Clean All The Sand now, up or down since last check, today's peak and low, the line of the day",
+  "asked": "simpler and just better; the last design was too much",
+  "theme": true,
+  "build": "coins",
+  "things": ["sand line", "sand dune", "hourglass", "broom", "sand grains", "bucket"],
+  "ideas": [
+    {"name": "Clean card", "body": "plain white card (near-black in dark), black number, gray labels, 1 thin sand-gold line for the day", "holds": "big number top left, change under it, the day's line beside or under it, peak and low as plain rows", "detail": "no shapes, no bands, no scenery", "own": false, "ground": "#FFFFFF #111111 #8E8E93 #C98A2E, dark twin #1C1C1E", "type": "rounded", "rows": "label left gray, value right ink", "fit": 5, "calm": true},
+    {"name": "Sand card", "body": "flat soft sand ground, deep brown ink, the day's line in deep brown", "holds": "big number top left, line at the bottom", "detail": "no dune, no sky", "own": true, "ground": "#F6E3B4 #3A2405 #8A5A1C #FFF6E0, dark twin #2B1F10", "type": "rounded", "rows": "label left, value right", "fit": 3},
+    {"name": "Night line", "body": "black ground, white number, 1 thin sand line", "holds": "number top, line under it", "detail": "no extra color", "own": false, "ground": "#000000 #FFFFFF #8E8E93 #F2C46D, dark twin #000000", "type": "rounded", "rows": "label left, value right", "fit": 3},
+    {"name": "Sand tile", "body": "1 sand-gold square with the count inside, white card around", "holds": "the tile holds the number, rows under it", "detail": "no chart", "own": true, "ground": "#FFFFFF #F2C46D #3A2405 #8E8E93, dark twin #1C1C1E", "type": "rounded", "rows": "label left, value right", "fit": 2}
+  ]
+}
